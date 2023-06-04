@@ -1,3 +1,3 @@
 This is a space to curate useful information about LLMs.
 
-* [[Evaluation]] - Ranking models. Finding the best models.
+* [[Evaluation]] How do I determine which LLM is the best?
